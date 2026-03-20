@@ -32,9 +32,7 @@ IPs with more than **3 failed logins** or more than **5 total requests** are fla
 ```bash
 python3 analyzer.py network_log.txt
 
----
-
-## Example Output
+## Example Output – Network Log Analyzer
 
 --- Network Security Report ---
 
@@ -42,4 +40,5 @@ Suspicious IP: 192.168.1.2 (4 failed logins)
 High traffic from 10.0.0.1: 6 requests
 
 Report saved to 'reports/report.txt'
+
 
