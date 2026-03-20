@@ -1,0 +1,4 @@
+--- Network Security Report ---
+
+Suspicious IP: 192.168.1.2 (4 failed logins)
+High traffic from 10.0.0.1: 6 requests
