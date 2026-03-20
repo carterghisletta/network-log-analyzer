@@ -31,3 +31,8 @@ IPs with more than **3 failed logins** or more than **5 total requests** are fla
 
 ```bash
 python3 analyzer.py network_log.txt
+
+## Example Output
+
+When running the Network Log Analyzer script, the console might display:
+
